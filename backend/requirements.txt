@@ -1,0 +1,30 @@
+fastapi>=0.115
+uvicorn>=0.34
+python-dotenv>=1.0
+python-multipart>=0.0.20
+
+# Database
+motor>=3.6
+pymongo>=4.9
+dnspython>=2.7
+
+# Auth
+PyJWT>=2.10
+bcrypt>=4.0
+
+# AI/ML
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.6
+sentence-transformers>=3.3
+nltk>=3.9
+
+# Resume parsing
+PyMuPDF>=1.25
+python-docx>=1.1
+rapidfuzz>=3.10
+
+# Testing / HTTP
+pytest>=8.3
+httpx>=0.28
+requests>=2.32
